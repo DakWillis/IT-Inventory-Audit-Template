@@ -1,0 +1,3 @@
+Asset_ID,Asset_Type,Make_Model (Sanitized),Status (Active/Spare/Repair/Retired),Location (General),Custodian_Role (Not Name),Owner_Team,Condition (Good/Fair/Poor),Acquired_Date,Last_Verified_Date,Verified_By (Role),Evidence_Ref (Safe),Notes
+LAP-001,Laptop,Dell Latitude (example),Active,Office,Staff User,IT,Good,2025-06-01,2026-01-20,IT Lead,PHOTO-REF-001,"Verified during batch 1"
+MON-014,Monitor,24in Monitor (example),Spare,Storage,IT Storage,IT,Fair,2024-11-02,2026-01-20,Auditor,PHOTO-REF-012,"Spare inventory"
