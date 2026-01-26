@@ -1,0 +1,2 @@
+Discrepancy_ID,Asset_ID,Discrepancy_Type (Missing/Untracked/Mismatch/Damaged/Retired),Date_Identified,Identified_By (Role),Location (General),Risk_Priority (P1/P2/P3),Owner,Due_Date,Status (Open/In Progress/Closed),Evidence_Ref (Safe),Notes
+DISP-001,LAP-009,Missing,2026-01-20,Auditor,Storage,P1,IT Lead,2026-01-27,Open,PHOTO-REF-099,"Not found in expected location"
