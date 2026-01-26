@@ -1,0 +1,1 @@
+Discrepancy_ID,Asset_ID,Discrepancy_Type (Missing/Untracked/Mismatch/Damaged/Retired),Date_Identified,Identified_By (Role),Location (General),Risk_Priority (P1/P2/P3),Owner,Due_Date,Status (Open/In Progress/Closed),Evidence_Ref (Safe),Notes
